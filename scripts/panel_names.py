@@ -14,7 +14,7 @@ import sys
 from common import TRANSLATIONS, WORK, load_json, save_json, src_hash, validate
 
 # Діапазони order у content, де лежать назви деталей
-RANGES = [(872, 1251), (1265, 1283), (1431, 1575)]
+RANGES = [(872, 1251), (1265, 1283), (1431, 1575), (1967, 1990)]
 
 NORM = {'RIght': 'Right', 'front': 'Front', 'back': 'Back', 'Sleev': 'Sleeve',
         'F': 'Front', 'B': 'Back', 'L': 'Left', 'R': 'Right'}
@@ -34,6 +34,7 @@ BASE = {
     'Apron Belt': ('Пасок фартуха', None, ''),
     'Belt': ('Пасок', None, ''),
     'Bodice': ('Ліф', None, ''),
+    'Elevated Bodice': ('Ліф із завищеною талією', None, ''),
     'Bodice Belt': ('Пасок ліфа', None, ''),
     'Bodice Button Placket': ('Планка ліфа з ґудзиками', None, ''),
     'Bodice Chest': ('Нагрудна частина ліфа', None, ''),
@@ -43,6 +44,7 @@ BASE = {
     'Bodice Cup': ('{s} чашка ліфа', LR_F, ''),
     'Bodice Eyelet Placket': ('{s} планка ліфа з люверсами', LR_F, ''),
     'Bodice Frill': ('Рюш ліфа', None, ''),
+    'Bodice Gathered Bust': ('Призібрана нагрудна частина ліфа', None, ''),
     'Bodice Lace': ('Мереживо ліфа', None, ''),
     'Bodice Neck': ('Горловина ліфа', None, ''),
     'Bodice Neck Band': ('Обшивка горловини ліфа', None, ''),
@@ -116,6 +118,8 @@ BASE = {
     'Sleeve Cuff': ('Манжета {s} рукава', LR_GEN, ''),
     'Sleeve Cuff Frill': ('Рюш манжети {s} рукава', LR_GEN, ''),
     'Sleeve Flounce': ('Волан {s} рукава', LR_GEN, ''),
+    'Sleeve Ruffle': ('Волан {s} рукава', LR_GEN, ''),
+    'Sleeve Ruffle Cuff': ('Манжета з воланом {s} рукава', LR_GEN, ''),
     'Sleeve Puff': ('Буф {s} рукава', LR_GEN, 'noup'),
     'Sleeve Shoulder': ('Плечова частина {s} рукава', LR_GEN, ''),
     'Sleeve Wing': ('Крильце {s} рукава', LR_GEN, ''),
